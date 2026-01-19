@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>The New View | Digital Business Card</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .bg-custom-blue {
+            background-color: #0d47a1;
+        }
+
+        .bg-custom-orange {
+            background-color: #ff5722;
+        }
+
+        .text-custom-blue {
+            color: #0d47a1;
+        }
+
+        .text-custom-orange {
+            color: #ff5722;
+        }
+
+        /* Diagonal Background Design like the image */
+        .header-bg {
+            position: relative;
+            background: #fff;
+            overflow: hidden;
+            padding-bottom: 40px;
+        }
+
+        .header-bg::before {
+            content: "";
+            position: absolute;
+            top: -50px;
+            right: -10%;
+            width: 120%;
+            height: 250px;
+            background: #0d47a1;
+            transform: rotate(-10deg);
+            z-index: 0;
+        }
+
+        .header-bg::after {
+            content: "";
+            position: absolute;
+            top: 100px;
+            right: -20%;
+            width: 100%;
+            height: 150px;
+            background: #03a9f4;
+            transform: rotate(-10deg);
+            z-index: -1;
+            opacity: 0.3;
+        }
+
+        .card-shadow {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-animate:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50">
+
+    <header class="relative bg-[#1a1a1a] overflow-hidden min-h-[600px] font-sans">
+        <div class="absolute top-0 right-0 w-full h-full pointer-events-none">
+            <div class="absolute top-0 right-[-20%] w-[80%] h-full bg-[#00a8e8] transform -skew-x-[35deg] origin-top">
+            </div>
+            <div
+                class="absolute top-0 right-[-40%] w-[60%] h-full bg-[#007cc0] transform -skew-x-[35deg] origin-top opacity-80">
+            </div>
+        </div>
+
+        <div class="relative z-10 flex flex-col items-center pt-8 px-5">
+            <div class=" p-4 rounded-xl shadow-xl w-72 mb-6">
+                <img src="images/logo.png" alt="Saanaira Resort & Spa" class="w-full">
+            </div>
+
+            <div class="text-center mb-6">
+                <h1 class="text-white text-2xl font-light tracking-wide border-b border-orange-300 pb-1 inline-block">
+                    Saanaira Resort & Spa
+                </h1>
+                <div class="mt-4">
+                    <h2 class="text-white font-bold text-lg tracking-widest uppercase">Gopalpur-on-Sea</h2>
+                    <p class="text-white text-sm font-medium tracking-wider uppercase opacity-90">Luxury Beach
+                        Destination</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2 w-full max-w-sm mb-10">
+                <a href="tel:7077683888"
+                    class="bg-[#0072b1] text-white py-2 px-1 rounded-full text-[10px] font-bold flex items-center justify-center shadow-lg">
+                    <i class="fas fa-phone-alt mr-1"></i> Call
+                </a>
+                <a href="https://wa.me/917077683888"
+                    class="bg-[#0072b1] text-white py-2 px-1 rounded-full text-[10px] font-bold flex items-center justify-center shadow-lg">
+                    <i class="fab fa-whatsapp mr-1 text-xs"></i> WhatsApp
+                </a>
+                <a href="https://www.google.com/maps/search/Saanaira+Resort+Gopalpur" target="_blank"
+                    class="bg-[#0072b1] text-white py-2 px-1 rounded-full text-[10px] font-bold flex items-center justify-center shadow-lg">
+                    <i class="fas fa-map-marker-alt mr-1"></i> Direction
+                </a>
+
+            </div>
+
+            <div class="w-full max-w-xs space-y-4 mb-10">
+                <div class="flex items-center space-x-4">
+                    <div
+                        class="w-10 h-10 bg-[#0072b1] rounded-full flex items-center justify-center text-white shrink-0 shadow-md">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <span class="text-white text-sm font-semibold tracking-wide">+91-7077683888</span>
+                </div>
+
+                <div class="flex items-center space-x-4">
+                    <div
+                        class="w-10 h-10 bg-[#0072b1] rounded-full flex items-center justify-center text-white shrink-0 shadow-md">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <span class="text-white text-xs font-semibold break-all underline">www.saanairaresorts.com</span>
+                </div>
+
+                <div class="flex items-center space-x-4">
+                    <div
+                        class="w-10 h-10 bg-[#0072b1] rounded-full flex items-center justify-center text-white shrink-0 shadow-md">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <span class="text-white text-[11px] font-medium leading-tight">
+                        Gopalpur-on-Sea, Ganjam, <br>Odisha - 761002
+                    </span>
+                </div>
+            </div>
+
+            <div class="w-full max-w-xs mb-8">
+                <div class="flex bg-white rounded-md overflow-hidden shadow-lg border border-gray-200">
+                    <span class="px-3 py-3 text-gray-500 font-bold border-r">+91</span>
+                    <input type="text" placeholder="Share with number..."
+                        class="flex-grow px-3 py-2 outline-none text-sm">
+                </div>
+                <button
+                    class="w-full mt-2 py-2 flex items-center justify-center text-white text-xs font-bold opacity-80 uppercase tracking-widest">
+                    <i class="fab fa-whatsapp mr-2 text-lg"></i> Share on WhatsApp
+                </button>
+            </div>
+
+            <div class="flex space-x-2 w-full max-w-sm pb-10">
+                <button
+                    class="flex-1 bg-[#0072b1] text-white py-3 rounded-md text-[11px] font-bold shadow-lg uppercase">
+                    Save Contact <i class="fas fa-download ml-1"></i>
+                </button>
+                <button
+                    class="flex-1 bg-[#0072b1] text-white py-3 rounded-md text-[11px] font-bold shadow-lg uppercase">
+                    Share Profile <i class="fas fa-share-alt ml-1"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-md mx-auto px-4 -mt-4 pb-20 space-y-8">
+
+        <section id="about">
+            <div class="bg-custom-blue text-white py-3 px-4 rounded-t-xl flex justify-between items-center">
+                <h2 class="font-bold uppercase tracking-widest text-sm">About Saanaira Resort & Spa</h2>
+                <i class="fas fa-history"></i>
+            </div>
+
+            <div class="bg-white p-6 rounded-b-xl shadow-md border-x border-b border-gray-100">
+                <p class="text-gray-600 text-sm leading-relaxed text-justify mb-4">
+                    Nestled along the serene shores of <span class="font-bold text-custom-blue">Gopalpur-on-Sea</span>
+                    in Odisha’s Ganjam district,
+                    <span class="font-bold text-custom-blue">Saanaira Resort & Spa</span> stands as one of Eastern
+                    India's most spectacular beach retreats.
+                    Originally established in <span class="font-semibold text-gray-800">1919</span> as The Blue Haven
+                    Resort, this legendary property was built to serve
+                    traders at the historic Gopalpur Port. Over the decades, it became famous for its vibrant Rock 'n'
+                    Roll nights and elite clientele,
+                    and today, it has been lovingly restored to blend timeless heritage with modern luxury.
+                </p>
+
+                <p class="text-gray-600 text-sm leading-relaxed text-justify">
+                    Beyond its history, Saanaira is a premier destination for unforgettable events. Whether hosting a
+                    <span class="font-semibold text-gray-800">wedding, corporate meet, or grand celebration</span>, we
+                    offer the capacity to host
+                    <span class="font-semibold text-gray-800">700–800 guests</span>. With a spacious indoor banquet hall
+                    and a beautifully landscaped
+                    outdoor lawn, we provide the perfect scenic charm for moments that are meant to be cherished
+                    forever.
+                </p>
+            </div>
+        </section>
+
+        <section id="services">
+            <div class="bg-custom-blue text-white py-3 px-4 rounded-t-xl flex justify-between items-center">
+                <h2 class="font-bold uppercase tracking-widest text-sm">Resort Amenities</h2>
+                <i class="fas fa-concierge-bell"></i>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4 mt-4">
+                <div class="bg-white p-3 rounded-xl shadow-sm border-b-4 border-custom-orange text-center group">
+                    <div class="overflow-hidden rounded-lg mb-3">
+                        <img src="images/355162.jpg"
+                            class="w-full h-60 object-cover group-hover:scale-110 transition-transform duration-300"
+                            alt="Restaurant">
+                    </div>
+                    <h3 class="font-bold text-[15px] text-gray-800 mb-2 uppercase">Fine Dining</h3>
+                </div>
+
+                <div class="bg-white p-3 rounded-xl shadow-sm border-b-4 border-custom-orange text-center group">
+                    <div class="overflow-hidden rounded-lg mb-3">
+                        <img src="images/luch.png"
+                            class="w-full h-60 object-cover group-hover:scale-110 transition-transform duration-300"
+                            alt="Spa">
+                    </div>
+                    <h3 class="font-bold text-[15px] text-gray-800 mb-2 uppercase">Made with love</h3>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="rooms">
+            <div class="bg-custom-blue text-white py-3 px-4 rounded-xl flex justify-between items-center mb-6">
+                <h2 class="font-bold uppercase tracking-widest text-sm">Discover Our Rooms</h2>
+                <i class="fas fa-bed"></i>
+            </div>
+
+            <div
+                class="bg-[#fff9f4] rounded-2xl overflow-hidden shadow-lg border border-orange-100 mb-8 transform hover:-translate-y-1 transition-all">
+                <img src="images/executiveroom.png" class="w-full h-56 object-cover" alt="Executive Room">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-extrabold text-gray-800 mb-2 tracking-tight">Executive Rooms</h3>
+                    <p class="text-xs font-bold text-custom-blue uppercase mb-3">Comfort with a Touch of Class</p>
+                    <a href="https://wa.me/your-number?text=I'm interested in the Executive Room"
+                        class="inline-block bg-custom-orange text-white px-10 py-3 rounded-full font-black text-sm shadow-xl hover:shadow-orange-200 transition-all uppercase tracking-wider">BOOK
+                        NOW</a>
+                </div>
+            </div>
+
+            <div
+                class="bg-[#fff9f4] rounded-2xl overflow-hidden shadow-lg border border-orange-100 mb-8 transform hover:-translate-y-1 transition-all">
+                <img src="images/premiumroom.png" class="w-full h-56 object-cover" alt="Premium Room">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-extrabold text-gray-800 mb-2 tracking-tight">Premium Rooms</h3>
+                    <p class="text-xs font-bold text-custom-blue uppercase mb-3">Ocean Views & Refined Comfort</p>
+                    <a href="https://wa.me/your-number?text=I'm interested in the Premium Room"
+                        class="inline-block bg-custom-orange text-white px-10 py-3 rounded-full font-black text-sm shadow-xl hover:shadow-orange-200 transition-all uppercase tracking-wider">BOOK
+                        NOW</a>
+                </div>
+            </div>
+
+            <div
+                class="bg-[#fff9f4] rounded-2xl overflow-hidden shadow-lg border border-orange-100 mb-8 transform hover:-translate-y-1 transition-all">
+                <img src="images/imperialroom.png" class="w-full h-56 object-cover" alt="Imperial Room">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-extrabold text-gray-800 mb-2 tracking-tight">Imperial Room</h3>
+                    <p class="text-xs font-bold text-custom-blue uppercase mb-3">Luxury with a Panoramic View</p>
+                    <a href="https://wa.me/your-number?text=I'm interested in the Imperial Room"
+                        class="inline-block bg-custom-orange text-white px-10 py-3 rounded-full font-black text-sm shadow-xl hover:shadow-orange-200 transition-all uppercase tracking-wider">BOOK
+                        NOW</a>
+                </div>
+            </div>
+
+            <div
+                class="bg-[#fff9f4] rounded-2xl overflow-hidden shadow-lg border border-orange-100 mb-8 transform hover:-translate-y-1 transition-all">
+                <img src="images/royalrooms.png" class="w-full h-56 object-cover" alt="Royal Room">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-extrabold text-gray-800 mb-2 tracking-tight">Royal Rooms</h3>
+                    <p class="text-xs font-bold text-custom-blue uppercase mb-3">Colonial Charm & Regal Touch</p>
+                    <a href="https://wa.me/your-number?text=I'm interested in the Royal Room"
+                        class="inline-block bg-custom-orange text-white px-10 py-3 rounded-full font-black text-sm shadow-xl hover:shadow-orange-200 transition-all uppercase tracking-wider">BOOK
+                        NOW</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="py-10 px-4 bg-gray-50">
+            <div
+                class="bg-custom-blue text-white py-3 px-4 rounded-xl flex justify-between items-center mb-6 max-w-4xl mx-auto">
+                <h2 class="font-bold uppercase tracking-widest text-sm">Resort Gallery</h2>
+                <i class="fas fa-images"></i>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <p class="text-center text-gray-500 text-sm mb-8">Take a visual tour of Saanaira Resort & Spa</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                    <div class="overflow-hidden rounded-lg shadow-md h-56">
+                        <img src="images/gall1.png" alt="Resort View"
+                            class="w-full h-full object-cover hover:scale-110 transition-duration-500 transition-all cursor-pointer">
+                    </div>
+
+                    <div class="overflow-hidden rounded-lg shadow-md h-56">
+                        <img src="images/gall2.png" alt="Gopalpur Beach"
+                            class="w-full h-full object-cover hover:scale-110 transition-all cursor-pointer">
+                    </div>
+
+                    <div class="overflow-hidden rounded-lg shadow-md h-56">
+                        <img src="images/gall3.png" alt="Spa"
+                            class="w-full h-full object-cover hover:scale-110 transition-all cursor-pointer">
+                    </div>
+
+                    <div class="overflow-hidden rounded-lg shadow-md h-56">
+                        <img src="images/gall4.png" alt="Restaurant"
+                            class="w-full h-full object-cover hover:scale-110 transition-all cursor-pointer">
+                    </div>
+
+                    <div class="overflow-hidden rounded-lg shadow-md h-56">
+                        <img src="images/gall5.png" alt="Ocean Sunset"
+                            class="w-full h-full object-cover hover:scale-110 transition-all cursor-pointer">
+                    </div>
+
+                    <div class="overflow-hidden rounded-lg shadow-md h-56">
+                        <img src="images/gall6.png" alt="Event Lawn"
+                            class="w-full h-full object-cover hover:scale-110 transition-all cursor-pointer">
+                    </div>
+
+                    <div class="overflow-hidden rounded-lg shadow-md h-56">
+                        <img src="images/gall7.png" alt="Event Lawn"
+                            class="w-full h-full object-cover hover:scale-110 transition-all cursor-pointer">
+                    </div>
+
+                    <div class="overflow-hidden rounded-lg shadow-md h-56">
+                        <img src="images/gall8.png" alt="Event Lawn"
+                            class="w-full h-full object-cover hover:scale-110 transition-all cursor-pointer">
+                    </div>
+                </div>
+
+                <div class="mt-8 text-center">
+                    <a href="https://www.saanairaresorts.com/Gallery.php" target="_blank"
+                        class="text-custom-blue font-bold text-xs uppercase border-b-2 border-custom-blue pb-1 hover:text-blue-700 transition-colors">
+                        View All Photos on Website
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center pb-20">
+            <div class="bg-white rounded-2xl p-6 shadow-inner border border-gray-100">
+                <p class="font-bold text-custom-blue mb-2 uppercase text-xs">Scan to Follow Us</p>
+
+                <div
+                    class="w-40 h-40 bg-white mx-auto rounded-lg mb-4 flex items-center justify-center border border-gray-200 shadow-sm overflow-hidden">
+                    <img src="images/qr.jpeg"
+                        alt="Instagram QR" class="w-full h-full object-cover">
+                </div>
+
+                <a href="https://www.instagram.com/saanairaresorts?utm_source=qr&igsh=MXNkaWc3ZmJxcnpkMQ=="
+                    target="_blank"
+                    class="inline-block mb-4 px-6 py-2 bg-gradient-to-r from-purple-500 via-pink-500 to-orange-500 text-white text-[10px] font-black rounded-full shadow-lg uppercase tracking-wider hover:opacity-90 transition-all">
+                    <i class="fab fa-instagram mr-1 text-sm"></i> Click to Follow
+                </a>
+
+                <p class="text-[10px] text-gray-400 font-medium italic">"Timeless Heritage, Modern Luxury Since 1919"
+                </p>
+            </div>
+
+            <div class="mt-8">
+                <p class="text-gray-400 text-[10px] uppercase font-bold tracking-widest">
+                    Designed by <span class="text-custom-blue">Spider Innovations</span>
+                </p>
+            </div>
+        </footer>
+    </main>
+
+    <nav
+        class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 px-6 py-3 flex justify-between items-center z-50">
+        <a href="#about" class="flex flex-col items-center text-custom-blue">
+            <i class="fas fa-user text-lg"></i>
+            <span class="text-[9px] font-bold mt-1">ABOUT</span>
+        </a>
+        <a href="#services" class="flex flex-col items-center text-gray-400 hover:text-custom-blue">
+            <i class="fas fa-concierge-bell text-lg"></i>
+            <span class="text-[9px] font-bold mt-1">SERVICES</span>
+        </a>
+        <div
+            class="bg-custom-orange w-12 h-12 rounded-full -mt-10 border-4 border-slate-50 flex items-center justify-center shadow-lg">
+            <i class="fas fa-home text-white"></i>
+        </div>
+        <a href="#gallery" class="flex flex-col items-center text-gray-400 hover:text-custom-blue">
+            <i class="fas fa-images text-lg"></i>
+            <span class="text-[9px] font-bold mt-1">GALLERY</span>
+        </a>
+        <a href="mailto:contact@newview.com" class="flex flex-col items-center text-gray-400 hover:text-custom-blue">
+            <i class="fas fa-envelope text-lg"></i>
+            <span class="text-[9px] font-bold mt-1">CONTACT</span>
+        </a>
+    </nav>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Animation on scroll for cards
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+
+        // 1. WhatsApp Share Functionality
+        const phoneInput = document.querySelector('input[placeholder="Share with number..."]');
+        // Selects the button immediately after the input container
+        const shareBtn = phoneInput.closest('div').nextElementSibling;
+
+        shareBtn.onclick = () => {
+            const number = phoneInput.value.trim();
+            const currentUrl = window.location.href;
+            const message = encodeURIComponent(`Check out Saanaira Resort & Spa: ${currentUrl}`);
+
+            if (number.length >= 10) {
+                window.open(`https://wa.me/91${number}?text=${message}`, '_blank');
+            } else {
+                alert("Please enter a valid 10-digit mobile number.");
+            }
+        };
+
+        // 2. Select the two bottom buttons by their position
+        const footerButtons = document.querySelectorAll('section#about ~ div button, header button');
+        // This finds buttons inside the flex container at the bottom of your header
+        const saveBtn = document.querySelectorAll('.flex.space-x-2 button')[0];
+        const shareProfileBtn = document.querySelectorAll('.flex.space-x-2 button')[1];
+
+        // Save Contact (VCF Download)
+        if (saveBtn) {
+            saveBtn.onclick = () => {
+                const vcardData = [
+                    "BEGIN:VCARD",
+                    "VERSION:3.0",
+                    "FN:Saanaira Resort & Spa",
+                    "TEL;TYPE=CELL:+917077683888",
+                    "URL:https://www.saanairaresorts.com",
+                    "ADR:;;Gopalpur-on-Sea;Ganjam;Odisha;;India",
+                    "END:VCARD"
+                ].join("\n");
+
+                const blob = new Blob([vcardData], { type: "text/vcard" });
+                const url = window.URL.createObjectURL(blob);
+                const newLink = document.createElement("a");
+                newLink.download = "Saanaira_Resort.vcf";
+                newLink.href = url;
+                newLink.click();
+            };
+        }
+
+        // Share Profile (Web Share API)
+        if (shareProfileBtn) {
+            shareProfileBtn.onclick = async () => {
+                if (navigator.share) {
+                    try {
+                        await navigator.share({
+                            title: 'Saanaira Resort & Spa',
+                            text: 'Explore luxury at Gopalpur-on-Sea.',
+                            url: window.location.href
+                        });
+                    } catch (err) {
+                        console.log("Share cancelled");
+                    }
+                } else {
+                    navigator.clipboard.writeText(window.location.href);
+                    alert("Link copied to clipboard!");
+                }
+            };
+        }
+    </script>
+</body>
+
+</html>
